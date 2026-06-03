@@ -1,0 +1,479 @@
+/* ========================= */
+/* RESET */
+/* ========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* ========================= */
+/* BODY */
+/* ========================= */
+
+body {
+
+  background:
+    radial-gradient(circle at top left, rgba(0,255,170,0.08), transparent 25%),
+    radial-gradient(circle at bottom right, rgba(0,200,255,0.06), transparent 25%),
+    linear-gradient(135deg, #071b16, #0d2b24, #10251f);
+
+  min-height: 100vh;
+
+  font-family: 'Times New Roman', Times, serif;
+
+  color: white;
+
+  overflow-x: hidden;
+}
+
+
+/* ========================= */
+/* AUTH */
+/* ========================= */
+
+.auth-body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+
+/* ========================= */
+/* AUTH CARD */
+/* ========================= */
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  background: rgba(30,30,30,0.95);
+  backdrop-filter: blur(8px);
+  padding: 35px 28px;
+  border-radius: 18px;
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0 0 25px rgba(0,255,170,0.12), 0 0 50px rgba(0,0,0,0.45);
+  text-align: center;
+}
+
+
+/* ========================= */
+/* LOGO */
+/* ========================= */
+
+.logo {
+  font-size: 60px;
+  margin-bottom: 10px;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0); }
+}
+
+
+/* ========================= */
+/* TITLES */
+/* ========================= */
+
+h1 {
+  color: #6dffcb;
+  margin-bottom: 8px;
+  text-shadow: 0 0 12px rgba(0,255,170,0.3);
+}
+
+.sub {
+  color: #cfcfcf;
+  margin-bottom: 25px;
+  font-size: 15px;
+}
+
+
+/* ========================= */
+/* INPUTS */
+/* ========================= */
+
+input {
+  width: 100%;
+  padding: 13px;
+  margin-top: 12px;
+
+  background: #2c2c2c;
+  border: 1px solid rgba(255,255,255,0.08);
+
+  border-radius: 10px;
+
+  color: white;
+  font-size: 15px;
+
+  outline: none;
+  transition: 0.25s;
+}
+
+input:focus {
+  border-color: #00ffaa;
+  box-shadow: 0 0 12px rgba(0,255,170,0.35);
+}
+
+
+/* ========================= */
+/* BUTTONS */
+/* ========================= */
+
+button {
+  width: 100%;
+  padding: 13px;
+  margin-top: 14px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: linear-gradient(to right, #00b894, #00d2a0);
+
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.25s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(to right, #009f80, #00e0aa);
+  box-shadow: 0 0 15px rgba(0,255,170,0.35);
+}
+
+
+/* ========================= */
+/* LINKS */
+/* ========================= */
+
+.link {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #d0d0d0;
+}
+
+.link a {
+  color: #00ffaa;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.link a:hover {
+  color: #00e0aa;
+}
+
+
+/* ========================= */
+/* MAIN CONTAINER */
+/* ========================= */
+
+.container {
+  width: 100%;
+  max-width: 1000px;
+
+  margin: 30px auto;
+
+  background: rgba(30,30,30,0.93);
+  backdrop-filter: blur(8px);
+
+  padding: 25px;
+  border-radius: 18px;
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  box-shadow: 0 0 25px rgba(0,255,170,0.12), 0 0 50px rgba(0,0,0,0.5);
+}
+
+
+/* ========================= */
+/* PROFILE */
+/* ========================= */
+
+.profile-section {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.profile-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.profile-pic {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #00ffaa;
+  box-shadow: 0 0 18px rgba(0,255,170,0.45);
+}
+
+.profile-pic:hover {
+  transform: scale(1.05);
+}
+
+
+/* ========================= */
+/* SETTINGS */
+/* ========================= */
+
+.profile-settings {
+  margin-bottom: 25px;
+}
+
+
+/* ========================= */
+/* INPUT GROUP */
+/* ========================= */
+
+.input-group {
+  display: flex;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.input-group input {
+  flex: 1;
+}
+
+.input-group button {
+  width: 180px;
+}
+
+
+/* ========================= */
+/* VOICE CONTROLS */
+/* ========================= */
+
+.voice-controls {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+
+/* ========================= */
+/* SYMPTOM LIST */
+/* ========================= */
+
+ul {
+  margin-top: 20px;
+  padding-left: 18px;
+}
+
+li {
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+
+/* ========================= */
+/* RESULTS */
+/* ========================= */
+
+#results {
+  margin-top: 25px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 18px;
+}
+
+
+/* ========================= */
+/* DISEASE CARD */
+/* ========================= */
+
+.disease-card {
+  background: rgba(42,42,42,0.95);
+  padding: 18px;
+  border-radius: 14px;
+
+  border-left: 6px solid goldenrod;
+
+  transition: 0.25s;
+}
+
+.disease-card:hover {
+  transform: translateY(-4px);
+}
+
+.disease-card h2 {
+  color: #6dffcb;
+}
+
+
+/* ========================= */
+/* SEVERITY COLORS */
+/* ========================= */
+
+.low { border-left-color: #2ecc71; }
+.moderate { border-left-color: #f39c12; }
+.high { border-left-color: #e74c3c; }
+.critical { border-left-color: #8b0000; }
+
+
+/* ========================= */
+/* PROGRESS BAR */
+/* ========================= */
+
+.probability-bar {
+  width: 100%;
+  height: 10px;
+  background: #111;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.probability-fill {
+  height: 100%;
+  background: linear-gradient(to right, #00ffaa, #00c3ff);
+}
+
+
+/* ========================= */
+/* WARNING */
+/* ========================= */
+
+.risk-warning {
+  margin-top: 14px;
+  padding: 12px;
+  border-radius: 10px;
+
+  background: linear-gradient(to right, #8b0000, #c40000);
+
+  text-align: center;
+  font-weight: bold;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.6; }
+  100% { opacity: 1; }
+}
+
+
+/* ========================= */
+/* VIRUSES */
+/* ========================= */
+
+.virus {
+  position: fixed;
+  font-size: 32px;
+  opacity: 0.08;
+  pointer-events: none;
+  animation: floatVirus 18s linear infinite;
+}
+
+.virus1 { top: 10%; left: 5%; }
+.virus2 { top: 50%; right: 10%; }
+.virus3 { bottom: 10%; left: 40%; }
+
+@keyframes floatVirus {
+  0% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-20px) rotate(180deg); }
+  100% { transform: translateY(0) rotate(360deg); }
+}
+
+
+/* ========================= */
+/* 🔥 3-DOT MENU (FIXED CLEAN UI) */
+/* ========================= */
+
+.menu-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.menu-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #2c2c2c;
+  color: white;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border: none;
+}
+
+.menu-btn:hover {
+  background: #3a3a3a;
+}
+
+.menu-dropdown {
+  position: absolute;
+  top: 50px;
+  width: 160px;
+
+  background: rgba(25,25,25,0.98);
+  border: 1px solid rgba(255,255,255,0.08);
+
+  border-radius: 12px;
+
+  display: none;
+  flex-direction: column;
+
+  overflow: hidden;
+  z-index: 1000;
+}
+
+.menu-dropdown button {
+  background: transparent;
+  border: none;
+  padding: 12px;
+  text-align: left;
+  color: white;
+}
+
+.menu-dropdown button:hover {
+  background: rgba(0,255,170,0.1);
+}
+
+
+/* ========================= */
+/* MOBILE */
+/* ========================= */
+
+@media(max-width:700px){
+
+  .container {
+    margin: 15px;
+    padding: 18px;
+  }
+
+  .input-group {
+    flex-direction: column;
+  }
+
+  .input-group button {
+    width: 100%;
+  }
+
+  .voice-controls {
+    flex-direction: column;
+  }
+
+  #results {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+}

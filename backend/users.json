@@ -1,0 +1,102 @@
+[
+  {
+    "username": "string",
+    "password": "string",
+    "profile_pic": "https://ui-avatars.com/api/?name=string&background=00b894&color=fff"
+  },
+  {
+    "username": "test",
+    "password": "1234",
+    "profile_pic": "https://ui-avatars.com/api/?name=test&background=00b894&color=fff"
+  },
+  {
+    "username": "misika",
+    "password": "admin",
+    "profile_pic": "https://ui-avatars.com/api/?name=misika&background=00b894&color=fff"
+  },
+  {
+    "username": "bukata",
+    "password": "bux",
+    "profile_pic": "https://ui-avatars.com/api/?name=bukata&background=00b894&color=fff"
+  },
+  {
+    "username": "sweh",
+    "password": "12345",
+    "profile_pic": "https://ui-avatars.com/api/?name=sweh&background=00b894&color=fff"
+  },
+  {
+    "username": "bali b",
+    "password": "123456789",
+    "profile_pic": "https://ui-avatars.com/api/?name=bali+b&background=00b894&color=fff"
+  },
+  {
+    "username": "bwalya",
+    "password": "123451",
+    "profile_pic": "https://ui-avatars.com/api/?name=bwalya&background=00b894&color=fff"
+  },
+  {
+    "username": "kizito chewe",
+    "password": "chewe33",
+    "profile_pic": "https://ui-avatars.com/api/?name=kizito+chewe&background=00b894&color=fff"
+  },
+  {
+    "username": "elon",
+    "password": "12345",
+    "profile_pic": "https://ui-avatars.com/api/?name=elon&background=00b894&color=fff"
+  },
+  {
+    "username": "henry",
+    "password": "22m03",
+    "profile_pic": "https://ui-avatars.com/api/?name=henry&background=00b894&color=fff"
+  },
+  {
+    "username": "j3",
+    "password": "appleid10",
+    "profile_pic": "https://ui-avatars.com/api/?name=j3&background=00b894&color=fff"
+  },
+  {
+    "username": "baby girl",
+    "password": "misika",
+    "profile_pic": "https://ui-avatars.com/api/?name=baby+girl&background=00b894&color=fff"
+  },
+  {
+    "username": "thandi",
+    "password": "thandilovesuuu",
+    "profile_pic": "https://ui-avatars.com/api/?name=thandi&background=00b894&color=fff"
+  },
+  {
+    "username": "chimwemwe.n",
+    "password": "chimzy",
+    "profile_pic": "https://ui-avatars.com/api/?name=chimwemwe.n&background=00b894&color=fff"
+  },
+  {
+    "username": "mr chimbaya",
+    "password": "12345",
+    "profile_pic": "https://ui-avatars.com/api/?name=mr+chimbaya&background=00b894&color=fff"
+  },
+  {
+    "username": "test12345",
+    "password": "test1",
+    "profile_pic": "https://ui-avatars.com/api/?name=test12345&background=00b894&color=fff"
+  },
+  {
+    "username": "besa",
+    "password": "mapalo"
+  },
+  {
+    "username": "mr chitalu",
+    "password": "12345"
+  },
+  {
+    "username": "mutembo",
+    "password": "mutembo"
+  },
+  {
+    "username": "PAUL",
+    "password": "paul"
+  },
+  {
+    "username": "Sascha",
+    "password": "mrpaul"
+  }
+]

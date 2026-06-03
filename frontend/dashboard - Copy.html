@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Medical Assistant Dashboard</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- FLOATING VIRUSES -->
+  <div class="virus virus1">🦠</div>
+  <div class="virus virus2">🦠</div>
+  <div class="virus virus3">🦠</div>
+
+  <!-- MAIN CONTAINER -->
+  <div class="container">
+
+    <!-- ================= PROFILE SECTION ================= -->
+
+    <div class="profile-section">
+
+      <div class="profile-wrapper">
+
+        <img
+          id="profilePic"
+          src="https://ui-avatars.com/api/?name=User&background=00b894&color=fff&size=128"
+          class="profile-pic"
+        >
+
+      </div>
+
+      <input
+        type="file"
+        accept="image/*"
+        onchange="loadProfilePic(event)"
+      >
+
+      <h2 id="displayUsername">Guest</h2>
+
+      <!-- ================= 3 DOT MENU ================= -->
+
+      <div class="menu-wrapper">
+
+        <button class="menu-btn" onclick="toggleMenu()">
+          ⋮
+        </button>
+
+        <div id="menuDropdown" class="menu-dropdown">
+
+          <button onclick="toggleSettings()">
+            Update Profile
+          </button>
+
+          <button onclick="logout()">
+            Logout
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- ================= TITLE ================= -->
+
+    <h1>🏥 Offline Medical Assistant</h1>
+
+    <!-- ================= SETTINGS (HIDDEN INITIALLY) ================= -->
+
+    <div
+      id="profileSettings"
+      class="profile-settings"
+      style="display:none;"
+    >
+
+      <h3>Account Settings</h3>
+
+      <input
+        id="newUsername"
+        type="text"
+        placeholder="New Username"
+      >
+
+      <input
+        id="newPassword"
+        type="password"
+        placeholder="New Password"
+      >
+
+      <button onclick="updateProfile()">
+        Update Profile
+      </button>
+
+    </div>
+
+    <!-- ================= SYMPTOM INPUT ================= -->
+
+    <div class="input-group">
+
+      <input
+        type="text"
+        id="symptomInput"
+        placeholder="Enter symptom (e.g fever)"
+      >
+
+      <button onclick="addSymptom()">
+        ➕ Add Symptom
+      </button>
+
+    </div>
+
+    <!-- ================= VOICE CONTROLS ================= -->
+
+    <div class="voice-controls">
+
+      <button onclick="startVoiceInput()">
+        🎤 Speak Symptoms
+      </button>
+
+      <button onclick="speakResults()">
+        🔊 Read Results
+      </button>
+
+    </div>
+
+    <!-- ================= SYMPTOMS LIST ================= -->
+
+    <ul id="symptomList"></ul>
+
+    <!-- ================= ACTIONS ================= -->
+
+    <button class="analyze-btn" onclick="analyzeSymptoms()">
+      🧠 Analyze Symptoms
+    </button>
+
+    <button onclick="clearSymptoms()">
+      🗑 Clear Symptoms
+    </button>
+
+    <!-- ================= RESULTS ================= -->
+
+    <div id="results"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,1051 @@
+[
+  {
+    "name": "Malaria",
+    "symptoms": [
+      "body weakness",
+      "sweating",
+      "vomiting"
+    ],
+    "severity": "High",
+    "advice": "Consult a doctor urgently."
+  },
+  {
+    "name": "Flu",
+    "symptoms": [
+      "sore throat",
+      "cough",
+      "fever"
+    ],
+    "severity": "Moderate",
+    "advice": "Monitor symptoms and rest."
+  },
+  {
+    "name": "Common Cold",
+    "symptoms": [
+      "sneezing",
+      "runny nose",
+      "cough"
+    ],
+    "severity": "Low",
+    "advice": "Home care, wear warm clothing, and hydration."
+  },
+  {
+    "name": "COVID-19",
+    "symptoms": [
+      "fever",
+      "dry cough",
+      "loss of taste"
+    ],
+    "severity": "Low",
+    "advice": "Consult a doctor urgently."
+  },
+  {
+    "name": "Typhoid",
+    "symptoms": [
+      "fever",
+      "stomach pain",
+      "weakness"
+    ],
+    "severity": "High",
+    "advice": "Consult a doctor urgently."
+  },
+  {
+    "name": "Pneumonia",
+    "symptoms": [
+      "cough",
+      "chest pain",
+      "difficulty breathing"
+    ],
+    "severity": "High",
+    "advice": "Consult a doctor urgently."
+  },
+  {
+    "name": "Asthma",
+    "symptoms": [
+      "wheezing",
+      "shortness of breath",
+      "chest tightness"
+    ],
+    "severity": "Moderate",
+    "advice": "Monitor symptoms,avoid smoke and dust areas,and rest."
+  },
+  {
+    "name": "Bronchitis",
+    "symptoms": [
+      "persistent cough",
+      "chest discomfort",
+      "shortness of breath"
+    ],
+    "severity": "Moderate",
+    "advice": "Monitor symptoms,avoid smoke and dust areas,and seek medical advice if symptoms worsen."
+  },
+  {
+    "name": "Tuberculosis",
+    "symptoms": [
+      "persistent cough",
+      "weight loss",
+      "night sweats"
+    ],
+    "severity": "High",
+    "advice": "Consult a doctor urgently."
+  },
+  {
+    "name": "Diabetes",
+    "symptoms": [
+      "thirst",
+      "frequent urination",
+      "unusual tiredness"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and see doctor for management."
+  },
+  {
+    "name": "Hypertension",
+    "symptoms": [
+      "headache",
+      "dizziness",
+      "blurred vision"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Migraine",
+    "symptoms": [
+      "headache",
+      "nausea",
+      "light sensitivity"
+    ],
+    "severity": "Moderate",
+    "advice": "Monitor symptoms and rest."
+  },
+  {
+    "name": "Ulcer",
+    "symptoms": [
+      "stomach pain",
+      "bloating",
+      "heartburn"
+    ],
+    "severity": "Moderate",
+    "advice": "Monitor symptoms and rest."
+  },
+  {
+    "name": "Gastritis",
+    "symptoms": [
+      "stomach pain",
+      "vomiting",
+      "nausea"
+    ],
+    "severity": "Moderate",
+    "advice": "Monitor symptoms and rest."
+  },
+  {
+    "name": "Appendicitis",
+    "symptoms": [
+      "abdominal pain",
+      "fever",
+      "vomiting"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Food Poisoning",
+    "symptoms": [
+      "vomiting",
+      "diarrhea",
+      "stomach cramps"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Dehydration",
+    "symptoms": [
+      "thirst",
+      "dry mouth",
+      "dizziness"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Anemia",
+    "symptoms": [
+      "fatigue",
+      "weakness",
+      "pale skin"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Dengue Fever",
+    "symptoms": [
+      "fever",
+      "rash",
+      "joint pain"
+    ],
+    "severity": "High",
+    "advice": "Consult a doctor urgently."
+  },
+  {
+    "name": "Cholera",
+    "symptoms": [
+      "diarrhea",
+      "vomiting",
+      "dehydration"
+    ],
+    "severity": "High",
+    "advice": "Consult a doctor urgently."
+  },
+  {
+    "name": "Measles",
+    "symptoms": [
+      "rash",
+      "fever",
+      "cough"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Chickenpox",
+    "symptoms": [
+      "itchy rash",
+      "fever",
+      "fatigue"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Mumps",
+    "symptoms": [
+      "swollen glands",
+      "fever",
+      "headache"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Hepatitis A",
+    "symptoms": [
+      "jaundice",
+      "fatigue",
+      "abdominal pain"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Hepatitis B",
+    "symptoms": [
+      "dark urine",
+      "jaundice",
+      "fatigue"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Hepatitis C",
+    "symptoms": [
+      "fatigue",
+      "joint pain",
+      "jaundice"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Kidney Infection",
+    "symptoms": [
+      "back pain",
+      "fever",
+      "frequent urination"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Kidney Stones",
+    "symptoms": [
+      "severe pain",
+      "blood in urine",
+      "nausea"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "UTI",
+    "symptoms": [
+      "burning urination",
+      "frequent urination",
+      "pain"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Back Pain",
+    "symptoms": [
+      "lower back pain",
+      "stiffness"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Arthritis",
+    "symptoms": [
+      "joint pain",
+      "swelling",
+      "stiffness"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Osteoporosis",
+    "symptoms": [
+      "bone pain",
+      "fractures",
+      "weak bones"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Allergy",
+    "symptoms": [
+      "sneezing",
+      "itchy eyes",
+      "rash"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Sinusitis",
+    "symptoms": [
+      "headache",
+      "nasal congestion",
+      "face pain"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Ear Infection",
+    "symptoms": [
+      "ear pain",
+      "fever",
+      "hearing loss"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Eye Infection",
+    "symptoms": [
+      "red eyes",
+      "itching",
+      "discharge"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Conjunctivitis",
+    "symptoms": [
+      "red eyes",
+      "watering",
+      "itching"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Heat Stroke",
+    "symptoms": [
+      "high fever",
+      "confusion",
+      "dizziness"
+    ],
+    "severity": "Critical",
+    "advice": "Seek emergency medical attention immediately."
+  },
+  {
+    "name": "Sunburn",
+    "symptoms": [
+      "skin redness",
+      "pain",
+      "blisters"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Burns",
+    "symptoms": [
+      "skin damage",
+      "pain",
+      "redness"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Cuts",
+    "symptoms": [
+      "bleeding",
+      "pain",
+      "swelling"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Fracture",
+    "symptoms": [
+      "bone pain",
+      "swelling",
+      "deformity"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Sprain",
+    "symptoms": [
+      "pain",
+      "swelling",
+      "limited movement"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Depression",
+    "symptoms": [
+      "sadness",
+      "fatigue",
+      "loss of interest"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Anxiety",
+    "symptoms": [
+      "nervousness",
+      "rapid heartbeat",
+      "sweating"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Insomnia",
+    "symptoms": [
+      "sleeplessness",
+      "fatigue",
+      "irritability"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Obesity",
+    "symptoms": [
+      "weight gain",
+      "fatigue",
+      "shortness of breath"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Malnutrition",
+    "symptoms": [
+      "weight loss",
+      "weakness",
+      "fatigue"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Scabies",
+    "symptoms": [
+      "itching",
+      "rash",
+      "skin irritation"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Fungal Infection",
+    "symptoms": [
+      "itching",
+      "redness",
+      "rash"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Ringworm",
+    "symptoms": [
+      "circular rash",
+      "itching",
+      "redness"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Athlete's Foot",
+    "symptoms": [
+      "itching",
+      "cracked skin",
+      "burning"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Stroke",
+    "symptoms": [
+      "face drooping",
+      "arm weakness",
+      "speech difficulty"
+    ],
+    "severity": "Critical",
+    "advice": "Seek emergency medical attention immediately."
+  },
+  {
+    "name": "Heart Attack",
+    "symptoms": [
+      "chest pain",
+      "shortness of breath",
+      "sweating"
+    ],
+    "severity": "Critical",
+    "advice": "Seek emergency medical attention immediately."
+  },
+  {
+    "name": "Angina",
+    "symptoms": [
+      "chest pain",
+      "pressure",
+      "fatigue"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Epilepsy",
+    "symptoms": [
+      "seizures",
+      "confusion",
+      "loss of consciousness"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Parkinson's Disease",
+    "symptoms": [
+      "tremor",
+      "slow movement",
+      "stiffness"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Alzheimer's Disease",
+    "symptoms": [
+      "memory loss",
+      "confusion",
+      "difficulty thinking"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Dementia",
+    "symptoms": [
+      "memory loss",
+      "confusion",
+      "personality changes"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Thyroid Disorder",
+    "symptoms": [
+      "fatigue",
+      "weight changes",
+      "neck swelling"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Goiter",
+    "symptoms": [
+      "neck swelling",
+      "difficulty swallowing",
+      "cough"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Sickle Cell Disease",
+    "symptoms": [
+      "pain",
+      "fatigue",
+      "anemia"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Leukemia",
+    "symptoms": [
+      "fatigue",
+      "frequent infections",
+      "bruising"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Lung Cancer",
+    "symptoms": [
+      "cough",
+      "weight loss",
+      "chest pain"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Skin Cancer",
+    "symptoms": [
+      "lesion ",
+      "ABCDE signs",
+      "sore that doesnt heal"
+    ],
+    "severity": "Low",
+    "advice": "Consult a doctor urgently."
+  },
+  {
+    "name": "Prostate Issues",
+    "symptoms": [
+      "urination problems",
+      "pain",
+      "weak flow"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Pregnancy",
+    "symptoms": [
+      "missed period",
+      "nausea",
+      "breast tenderness"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Morning Sickness",
+    "symptoms": [
+      "nausea",
+      "vomiting",
+      "dizziness"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Eczema",
+    "symptoms": [
+      "itchy skin",
+      "rash",
+      "dry skin"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Psoriasis",
+    "symptoms": [
+      "skin patches",
+      "itching",
+      "redness"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Tetanus",
+    "symptoms": [
+      "muscle stiffness",
+      "spasms",
+      "jaw locking"
+    ],
+    "severity": "Critical",
+    "advice": "Seek emergency medical attention immediately."
+  },
+  {
+    "name": "Sepsis",
+    "symptoms": [
+      "fever",
+      "rapid heartbeat",
+      "confusion"
+    ],
+    "severity": "Critical",
+    "advice": "Seek emergency medical attention immediately."
+  },
+  {
+    "name": "Meningitis",
+    "symptoms": [
+      "stiff neck",
+      "fever",
+      "headache"
+    ],
+    "severity": "Critical",
+    "advice": "Seek emergency medical attention immediately."
+  },
+  {
+    "name": "Vertigo",
+    "symptoms": [
+      "dizziness",
+      "loss of balance",
+      "nausea"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Tonsillitis",
+    "symptoms": [
+      "sore throat",
+      "fever",
+      "swollen tonsils"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Laryngitis",
+    "symptoms": [
+      "loss of voice",
+      "sore throat",
+      "dry cough"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Gout",
+    "symptoms": [
+      "joint pain",
+      "swelling",
+      "redness"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Hyperthyroidism",
+    "symptoms": [
+      "weight loss",
+      "anxiety",
+      "rapid heartbeat"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Hypothyroidism",
+    "symptoms": [
+      "fatigue",
+      "weight gain",
+      "dry skin"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Viral Fever",
+    "symptoms": [
+      "fever",
+      "body pain",
+      "fatigue"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Bacterial Infection",
+    "symptoms": [
+      "fever",
+      "swelling",
+      "pain"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Stomach Flu",
+    "symptoms": [
+      "vomiting",
+      "diarrhea",
+      "cramps"
+    ],
+    "severity": "Moderate",
+    "advice": "Monitor symptoms and rest."
+  },
+  {
+    "name": "Hemorrhoids",
+    "symptoms": [
+      "pain",
+      "bleeding",
+      "itching"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Panic Attack",
+    "symptoms": [
+      "fear",
+      "rapid heartbeat",
+      "shortness of breath"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Motion Sickness",
+    "symptoms": [
+      "nausea",
+      "dizziness",
+      "vomiting"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Dry Eye Syndrome",
+    "symptoms": [
+      "dry eyes",
+      "burning",
+      "redness"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Cataracts",
+    "symptoms": [
+      "blurred vision",
+      "faded colors",
+      "night vision issues"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Glaucoma",
+    "symptoms": [
+      "eye pain",
+      "blurred vision",
+      "headache"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Peptic Ulcer",
+    "symptoms": [
+      "burning stomach pain",
+      "bloating",
+      "heartburn"
+    ],
+    "severity": "Moderate",
+    "advice": "Monitor symptoms and rest."
+  },
+  {
+    "name": "Constipation",
+    "symptoms": [
+      "hard stool",
+      "abdominal pain",
+      "bloating"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Diarrhea",
+    "symptoms": [
+      "loose stool",
+      "dehydration",
+      "cramps"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Acid Reflux",
+    "symptoms": [
+      "heartburn",
+      "chest discomfort",
+      "sour taste"
+    ],
+    "severity": "Moderate",
+    "advice": "Monitor symptoms and rest."
+  },
+  {
+    "name": "Pleurisy",
+    "symptoms": [
+      "sharp chest pain",
+      "cough",
+      "difficulty breathing"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Sciatica",
+    "symptoms": [
+      "leg pain",
+      "lower back pain",
+      "numbness"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Fibromyalgia",
+    "symptoms": [
+      "muscle pain",
+      "fatigue",
+      "sleep problems"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Lyme Disease",
+    "symptoms": [
+      "rash",
+      "fever",
+      "joint pain"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Rabies",
+    "symptoms": [
+      "fever",
+      "fear of water",
+      "confusion"
+    ],
+    "severity": "Critical",
+    "advice": "Seek emergency medical attention immediately."
+  },
+  {
+    "name": "Polio",
+    "symptoms": [
+      "muscle weakness",
+      "fever",
+      "paralysis"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Whooping Cough",
+    "symptoms": [
+      "severe cough",
+      "runny nose",
+      "fever"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Scarlet Fever",
+    "symptoms": [
+      "rash",
+      "fever",
+      "sore throat"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Celiac Disease",
+    "symptoms": [
+      "bloating",
+      "diarrhea",
+      "fatigue"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Crohn's Disease",
+    "symptoms": [
+      "abdominal pain",
+      "diarrhea",
+      "weight loss"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "Ulcerative Colitis",
+    "symptoms": [
+      "bloody stool",
+      "abdominal pain",
+      "fatigue"
+    ],
+    "severity": "Moderate",
+    "advice": "Monitor symptoms and rest."
+  },
+  {
+    "name": "Endometriosis",
+    "symptoms": [
+      "pelvic pain",
+      "painful periods",
+      "fatigue"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  },
+  {
+    "name": "PCOS",
+    "symptoms": [
+      "irregular periods",
+      "weight gain",
+      "acne"
+    ],
+    "severity": "Low",
+    "advice": "Home care, rest, and hydration."
+  }
+]
